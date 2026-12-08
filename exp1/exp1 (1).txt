@@ -1,0 +1,14 @@
+﻿Experiment No. 1.
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+
+Client-Server Architecture:
+The client-server model is a distributed application framework partitioning tasks or workloads between the providers of a resource or service, called servers, and service requesters, called clients.
+* Client: The device or software (like a web browser) that requests data or services.
+* Server: The centralized machine or program that hosts resources, processes the client's request, and returns the appropriate data.
+
+
+HTTP Requests and Responses
+Communication between clients and servers happens via the Hypertext Transfer Protocol (HTTP).
+* HTTP Request: Sent by the client. It contains a method (like GET to retrieve data, or POST to send data), a URL destination, headers (metadata), and sometimes a body (payload).
+* HTTP Response: Sent by the server. It contains a status code (e.g., 200 OK for success, 404 Not Found), response headers, and the requested data (often in HTML or JSON format).
