@@ -1,0 +1,14 @@
+﻿Experiment No: 9
+
+
+Aim: Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+
+Theory
+UI/UX Principles in Pure HTML: User Interface (UI) and User Experience (UX) are usually associated with CSS and colors, but the foundation of good UI/UX is actually how the HTML is structured. A well-organized, intuitive webpage ensures users can find what they need easily.
+Key HTML Elements for Good UI/UX:
+* Navigation Menu (<nav>, <ul>, <a>): Provides a clear roadmap of the website using internal links (anchor tags pointing to section IDs) so users can jump to different parts of the page without scrolling.
+* Structured Sections (<section>, <hr>, Headings): Using sequential headings (<h1> to <h3>) and horizontal rules (<hr>) creates a visual hierarchy, making the page easily scannable.
+* Form Organization (<fieldset>, <legend>): Groups related form elements together inside a visible box with a title, making long forms much easier to read and fill out.
+* Feedback Messages (<mark>, <strong>): Providing immediate visual feedback (like a success or alert message) is a core UX principle so the user knows what is happening.
+* Collapsible Content (<details>, <summary>): Reduces screen clutter by hiding secondary information until the user clicks to expand it.

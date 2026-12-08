@@ -1,0 +1,25 @@
+﻿Experiment No: 11
+
+
+Aim: To design and style a webpage demonstrating the three methods of applying CSS (Inline, Internal, and External) alongside CSS selectors, color models, measurement units, typography, and text styling properties.
+
+
+Theory: 1. Methods of Applying CSS
+* External CSS: Styles are written in a separate .css file and linked to the HTML document using the <link> tag inside the <head>. It promotes reusability across multiple pages and keeps content separate from presentation.
+* Internal CSS: Styles are defined within a <style> element inside the <head> section of a single HTML page. It is useful for page-specific styling.
+* Inline CSS: Styles are applied directly to an individual HTML element using the style attribute. It holds the highest specificity among the three methods, overriding internal and external rules.
+2. CSS Selectors
+Selectors target specific HTML elements to apply styles:
+* Element Selector: Targets elements by tag name (e.g., body, p).
+* Class Selector (.class): Targets all elements with a specific class attribute.
+* ID Selector (#id): Targets a single unique element with a specific id attribute.
+* Grouping Selector (h1, h2): Applies the same styles to multiple selectors simultaneously.
+* Combinators: Descendant (div p) targets nested elements at any depth, while Child (ul > li) targets only direct children.
+* Attribute & Pseudo-class Selectors: Target elements based on attributes (a[target="_blank"]) or states (:hover).
+3. Colors & Units
+* Color Formats: CSS supports Hexadecimal (#2563eb), RGB/RGBA (rgb(248, 250, 252) with alpha transparency), and HSL/HSLA (Hue, Saturation, Lightness, Alpha).
+* Measurement Units: Absolute units (px) maintain fixed dimensions, whereas Relative units (em relative to parent font size, rem relative to root font size, vw relative to viewport width, %) scale dynamically across screen sizes.
+4. Typography & Text Styling
+* Typography: Controls font appearance via font-family, font-size, font-weight, font-style, and line-height.
+* Text Styling: Modifies text layout and decoration using text-align, text-decoration, text-transform, letter-spacing, word-spacing, and text-shadow.
+*

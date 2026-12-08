@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 13 - Product Card Layout &amp; CSS Box Model</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    margin: 0;
+    padding: 30px;
+  }
+  .page-header {
+    text-align: center;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+  }
+  .cards-wrapper {
+    max-width: 1020px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .product-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    height: 410px;
+    margin: 12px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    text-align: left;
+  }
+  .product-card.featured {
+    border: 3px solid #2563eb;
+    background-color: #eff6ff;
+  }
+  .card-banner {
+    width: 100%;
+    height: 120px;
+    background-color: #dbeafe;
+    border: 1px solid #93c5fd;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+  .card-banner h3 {
+    margin: 12px 0 4px;
+    color: #1e40af;
+  }
+  .price-tag {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0f172a;
+    margin: 10px 0;
+  }
+  .card-desc {
+    font-size: 14px;
+    color: #475569;
+    height: 85px;
+    margin-bottom: 15px;
+  }
+  .btn-enroll {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    border: none;
+  }
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <h1 style="margin:0;">CAMPUS TECH SERVICES &amp; WORKSHOPS</h1>
+  <p style="margin:6px 0 0;">CSS Box Model Demonstration (<code>box-sizing: border-box</code>, Width, Height, Margin, Padding &amp; Borders)</p>
+</div>
+
+<div class="cards-wrapper">
+  <div class="product-card">
+    <div class="card-banner">
+      <h3>Frontend Starter</h3>
+      <small>HTML5 &amp; CSS3 Bootcamp</small>
+    </div>
+    <div class="price-tag">₹499 / Sem</div>
+    <p class="card-desc">Hands-on training in semantic HTML5, modern CSS box model, responsive layouts, and browser developer tools.</p>
+    <a href="#" class="btn-enroll">Select Plan</a>
+  </div>
+
+  <div class="product-card featured">
+    <div class="card-banner" style="background-color:#bfdbfe;">
+      <h3>Full-Stack Pro</h3>
+      <small>Most Popular Student Track</small>
+    </div>
+    <div class="price-tag">₹999 / Sem</div>
+    <p class="card-desc">Includes Frontend Starter plus Bootstrap 5 components, GitHub Pages deployment, and live capstone mentorship.</p>
+    <a href="#" class="btn-enroll">Enroll Now</a>
+  </div>
+
+  <div class="product-card">
+    <div class="card-banner">
+      <h3>UI/UX Design Lab</h3>
+      <small>Wireframing &amp; Accessibility</small>
+    </div>
+    <div class="price-tag">₹699 / Sem</div>
+    <p class="card-desc">Master usability heuristics, WCAG accessibility standards, color contrast, and mobile-first interface design.</p>
+    <a href="#" class="btn-enroll">Select Plan</a>
+  </div>
+</div>
+
+</body>
+</html>

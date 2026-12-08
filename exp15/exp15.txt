@@ -1,0 +1,16 @@
+﻿Experiment No: 15
+
+
+Aim: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries
+
+
+Theory: To make a news portal adapt smoothly from a narrow phone screen to a wide desktop monitor, fixed pixel layouts (px) are replaced with fluid units and conditional CSS rules.
+* Relative Units (rem, em, %):
+   * % (Percentage) sizes layout containers relative to their parent element (e.g., width: 92% leaves clean breathing room on any screen).
+   * rem (Root EM) scales typography and spacing relative to the root <html> font size (default 16px), keeping text proportional and accessible.
+   * em scales relative to the current element's font size, useful for button or badge padding that grows with its text.
+* Viewport Units (vw, vh, vmin):
+   * 1vw equals 1% of the browser's viewport width; 1vh equals 1% of the viewport height.
+   * Using min-height: 30vh on a breaking-news banner ensures the hero section always occupies a balanced portion of the screen height regardless of device size.
+* Breakpoints: Specific screen-width thresholds where a layout shifts to prevent cramped text or overly long lines—commonly around 600px–768px (tablets) and 992px–1024px (desktops).
+* Media Queries (@media): CSS rules that apply styles only when the viewport matches a condition (such as @media (min-width: 768px)). Writing mobile-first CSS means designing the simple single-column mobile layout first, then adding @media (min-width: ...) rules to expand into multi-column tablet and desktop grids.

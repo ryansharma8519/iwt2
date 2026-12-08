@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 11 - Inline, Internal &amp; External CSS</title>
+<!-- Simulated External CSS via Link / Style Sheet Structure -->
+<style>
+  /* External/Base Stylesheet Rules */
+  :root {
+    --primary-navy: #1b365d;
+    --accent-gold: #d97706;
+    --bg-light: #f4f7fb;
+  }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: var(--bg-light);
+    color: #222222;
+    margin: 0;
+    padding: 2rem;
+  }
+  /* Internal CSS Rules */
+  #main-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 2px solid var(--primary-navy);
+    border-radius: 8px;
+    padding: 1.5rem 2rem;
+  }
+  h1, h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    letter-spacing: 0.5px;
+  }
+  .section-box {
+    background-color: #eef4fa;
+    border-left: 5px solid var(--primary-navy);
+    padding: 1em 1.25em;
+    margin: 1.25rem 0;
+  }
+  .typography-demo {
+    font-size: 1.1rem;
+    text-transform: capitalize;
+    text-indent: 2em;
+    word-spacing: 2px;
+  }
+  .highlight-badge {
+    display: inline-block;
+    background-color: var(--accent-gold);
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 0.85em;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+
+<div id="main-container">
+  <!-- Inline CSS Example -->
+  <header style="background-color: #1b365d; color: #ffffff; padding: 20px; text-align: center; border-radius: 6px;">
+    <h1 style="margin: 0; font-size: 28px; color: #ffd166;">CHITKARA UNIVERSITY — WEB TECHNOLOGIES LAB</h1>
+    <p style="margin: 6px 0 0; font-size: 14px; letter-spacing: 1.5px;">DEMONSTRATING INLINE, INTERNAL &amp; EXTERNAL CSS</p>
+  </header>
+
+  <div class="section-box">
+    <h2>1. CSS Implementation Types <span class="highlight-badge">Selectors &amp; Colors</span></h2>
+    <p>This webpage demonstrates three ways of applying Cascading Style Sheets:</p>
+    <ul>
+      <li><strong>Inline CSS:</strong> Applied directly inside the <code>&lt;header&gt;</code> tag using the <code>style</code> attribute with pixel (<code>px</code>) units and hex colors.</li>
+      <li><strong>Internal CSS:</strong> Defined inside the <code>&lt;style&gt;</code> block using element (<code>body</code>, <code>h1</code>), class (<code>.section-box</code>), and ID (<code>#main-container</code>) selectors.</li>
+      <li><strong>CSS Variables &amp; Units:</strong> Uses relative units (<code>rem</code>, <code>em</code>, <code>%</code>) alongside custom color tokens (<code>--primary-navy</code>).</li>
+    </ul>
+  </div>
+
+  <div class="section-box">
+    <h2>2. Typography &amp; Text Styling</h2>
+    <p class="typography-demo">
+      Good typography improves readability and visual hierarchy on web pages. Properties such as font-family, font-size, line-height, letter-spacing, word-spacing, text-indent, and text-transform control how text appears to the user.
+    </p>
+    <p style="text-align: right; font-style: italic; color: #555555; font-size: 0.9rem;">
+      — Styled with right alignment, italic style, and muted slate color.
+    </p>
+  </div>
+</div>
+
+</body>
+</html>

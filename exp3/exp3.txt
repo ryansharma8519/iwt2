@@ -1,0 +1,11 @@
+﻿* Aim: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>,<aside> and<footer>.
+* 1. Theory
+* What are Semantic HTML5 Elements? Semantic HTML elements are tags that clearly describe their meaning to both the web browser and the developer. Unlike non-semantic tags such as <div> and <span> (which tell us nothing about their content), semantic tags define the structure of the webpage logically. This improves accessibility for screen readers and helps with Search Engine Optimization (SEO).
+* For this department webpage, we will use the following semantic tags:
+* <header>: Represents the introductory content or a set of navigational links. Usually contains the department name or logo.
+* <nav>: Used for the main navigation links (e.g., Home, About, Courses, Faculty).
+* <section>: Represents a standalone thematic grouping of content, usually containing its own heading (e.g., "About the Department").
+* <article>: Represents an independent, self-contained piece of content that could make sense on its own (e.g., a specific news update or an event announcement).
+* <aside>: Represents content tangentially related to the main content around it. It is commonly used for sidebars, quick links, or announcements.
+* <footer>: Represents the footer of the page. It typically contains copyright information, contact details, or social media links.
+*

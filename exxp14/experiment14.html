@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 14 - Campus Cafeteria Menu (CSS Flexbox)</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #fffbeb;
+    color: #451a03;
+    margin: 0;
+    padding: 0;
+  }
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #78350f;
+    color: #ffffff;
+    padding: 16px 32px;
+  }
+  .nav-links {
+    display: flex;
+    gap: 20px;
+  }
+  .nav-links a {
+    color: #fde68a;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .container {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 16px;
+  }
+  .menu-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+  }
+  .menu-item {
+    flex: 1 1 280px;
+    max-width: 340px;
+    background-color: #ffffff;
+    border: 1px solid #fcd34d;
+    border-radius: 10px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px dashed #d97706;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+  }
+  .item-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #92400e;
+  }
+  .item-price {
+    font-weight: bold;
+    color: #15803d;
+    font-size: 16px;
+  }
+  .tag {
+    align-self: flex-start;
+    background-color: #fef3c7;
+    color: #92400e;
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div>
+    <strong style="font-size: 22px;">CHITKARA SQUARE CAFETERIA</strong><br>
+    <small>Fresh &amp; Healthy Campus Food Menu</small>
+  </div>
+  <div class="nav-links">
+    <a href="#snacks">Snacks</a>
+    <a href="#meals">Meals</a>
+    <a href="#beverages">Beverages</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h2 style="text-align:center;">Today's Special Menu (CSS Flexbox Catalogue)</h2>
+
+  <div class="menu-grid">
+    <div class="menu-item">
+      <div>
+        <div class="item-header">
+          <span class="item-title">Paneer Tikka Wrap</span>
+          <span class="item-price">₹90</span>
+        </div>
+        <p>Grilled cottage cheese cubes wrapped in whole-wheat tortilla with mint chutney and crunchy veggies.</p>
+      </div>
+      <span class="tag">Bestseller</span>
+    </div>
+
+    <div class="menu-item">
+      <div>
+        <div class="item-header">
+          <span class="item-title">Masala Dosa &amp; Sambar</span>
+          <span class="item-price">₹80</span>
+        </div>
+        <p>Crispy golden rice crepe stuffed with spiced potato filling, served with hot sambar and coconut chutney.</p>
+      </div>
+      <span class="tag">South Indian</span>
+    </div>
+
+    <div class="menu-item">
+      <div>
+        <div class="item-header">
+          <span class="item-title">Veg Hakka Noodles</span>
+          <span class="item-price">₹85</span>
+        </div>
+        <p>Wok-tossed noodles with bell peppers, carrots, spring onions, and mild soy-garlic seasoning.</p>
+      </div>
+      <span class="tag">Hot &amp; Fresh</span>
+    </div>
+
+    <div class="menu-item">
+      <div>
+        <div class="item-header">
+          <span class="item-title">Cold Coffee Frappe</span>
+          <span class="item-price">₹60</span>
+        </div>
+        <p>Chilled blended espresso with creamy milk and a dusting of rich cocoa powder.</p>
+      </div>
+      <span class="tag">Beverage</span>
+    </div>
+
+    <div class="menu-item">
+      <div>
+        <div class="item-header">
+          <span class="item-title">Classic Veg Burger</span>
+          <span class="item-price">₹70</span>
+        </div>
+        <p>Crispy herb-potato patty layered with lettuce, tomato, cheese slice, and tangy house sauce.</p>
+      </div>
+      <span class="tag">Quick Bite</span>
+    </div>
+
+    <div class="menu-item">
+      <div>
+        <div class="item-header">
+          <span class="item-title">Fresh Fruit Bowl</span>
+          <span class="item-price">₹55</span>
+        </div>
+        <p>Seasonal diced papaya, watermelon, apple, and pomegranate topped with roasted chia seeds.</p>
+      </div>
+      <span class="tag">Healthy Choice</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

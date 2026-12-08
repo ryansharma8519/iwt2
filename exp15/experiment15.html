@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 15 - Responsive Campus News Portal</title>
+<style>
+  * { box-sizing: border-box; }
+  html { font-size: 16px; }
+  body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #f9fafb;
+    color: #111827;
+  }
+  .hero-banner {
+    min-height: 22vh;
+    background-color: #111827;
+    color: #ffffff;
+    padding: 3vh 4vw;
+    text-align: center;
+    border-bottom: 4px solid #dc2626;
+  }
+  .hero-banner h1 {
+    font-size: clamp(1.6rem, 3.5vw, 2.8rem);
+    margin: 0;
+    letter-spacing: 1px;
+  }
+  .hero-banner p {
+    font-family: Arial, sans-serif;
+    font-size: 0.95rem;
+    color: #d1d5db;
+    margin-top: 0.5rem;
+  }
+  .news-layout {
+    width: 92vw;
+    max-width: 1200px;
+    margin: 2rem auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .lead-story, .side-story {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    padding: 1.25rem;
+    border-radius: 6px;
+  }
+  .category-label {
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #dc2626;
+    text-transform: uppercase;
+  }
+  /* Tablet Breakpoint */
+  @media (min-width: 600px) {
+    .news-layout {
+      grid-template-columns: 1fr 1fr;
+    }
+    .lead-story {
+      grid-column: span 2;
+    }
+  }
+  /* Desktop Breakpoint */
+  @media (min-width: 992px) {
+    .news-layout {
+      grid-template-columns: 2fr 1fr 1fr;
+    }
+    .lead-story {
+      grid-column: span 1;
+      grid-row: span 2;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero-banner">
+  <h1>THE CAMPUS CHRONICLE</h1>
+  <p>Responsive News Portal • Adapts to Mobile (&lt;600px), Tablet (600px–991px), and Desktop (&ge;992px)</p>
+</header>
+
+<main class="news-layout">
+  <article class="lead-story">
+    <span class="category-label">Featured Technology News</span>
+    <h2>CSE Department Hosts Annual Web Innovation Hackathon 2026</h2>
+    <p>Over 300 first-year engineering students participated in a 24-hour web development challenge focused on building accessible, responsive web portals using HTML5, CSS3, and modern design principles.</p>
+    <p>Judges praised teams for clean semantic structure, mobile-first media queries, and fast page performance across mobile and desktop viewports.</p>
+  </article>
+
+  <article class="side-story">
+    <span class="category-label">Academics</span>
+    <h3>New Cloud &amp; Web Lab Inaugurated</h3>
+    <p>Equipped with high-speed workstations and modern developer tools for practical sessions.</p>
+  </article>
+
+  <article class="side-story">
+    <span class="category-label">Campus Life</span>
+    <h3>TechNova Cultural &amp; Coding Fest</h3>
+    <p>Registrations open for UI design sprints, debugging contests, and robotics exhibitions.</p>
+  </article>
+
+  <article class="side-story">
+    <span class="category-label">Sports</span>
+    <h3>Inter-Department Cricket Trophy</h3>
+    <p>Computer Science XI advances to the semi-finals after a thrilling finish.</p>
+  </article>
+
+  <article class="side-story">
+    <span class="category-label">Library</span>
+    <h3>Digital E-Library Portal Upgrade</h3>
+    <p>Students can now access MDN documentation, e-books, and research journals 24/7.</p>
+  </article>
+</main>
+
+</body>
+</html>

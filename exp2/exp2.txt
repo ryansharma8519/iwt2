@@ -1,0 +1,18 @@
+﻿Experiment No. 2.
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+Theory: HTML5 Basics
+HTML5 Document Structure: An HTML5 document has a standard skeleton that helps web browsers understand and display the page correctly:
+* <!DOCTYPE html>: Declares that the document is an HTML5 document.
+* <html>: The root element that wraps all the content on the page.
+* <head>: Contains meta-information about the document, such as the <title> (which appears on the browser tab).
+* <body>: Contains all the visible content of the webpage, like text, images, and links.
+HTML Tags Used in This Experiment:
+* Headings (<h1> to <h6>): Used to define section titles. <h1> is the largest and most important, while <h6> is the smallest.
+* Paragraphs (<p>): Used to define blocks of text.
+* Text Formatting: Tags used to style text directly.
+   * <b> or <strong>: Makes text bold.
+   * <i> or <em>: Makes text italicized.
+   * <u>: Underlines text.
+   * <mark>: Highlights text.
+* Hyperlinks (<a>): The anchor tag is used to link to other webpages. It uses the href attribute to specify the URL.
+* Comments (<!-- -->): Used to leave notes in the code. Comments are ignored by the browser and do not show up on the actual webpage.

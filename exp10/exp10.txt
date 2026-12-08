@@ -1,0 +1,22 @@
+﻿Experiment No:10
+
+
+Aim: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboardfriendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+
+
+
+Theory:
+
+
+Web Accessibility (A11y) Overview: Web accessibility ensures that websites are usable by everyone, including people with visual, motor, auditory, or cognitive disabilities. By using standard HTML correctly, we can make webpages compatible with assistive technologies like screen readers and keyboard-only navigation.
+Key Accessibility Features Implemented:
+* Semantic HTML (<main>, <nav>, etc.): Helps screen readers understand the structure and layout of the page.
+* "Skip to Main Content" Link: A crucial feature for keyboard-only users, allowing them to bypass repetitive navigation menus and jump straight to the core content.
+* Alternative Text (alt=".."): Provides a text description of images for visually impaired users using screen readers. If an image fails to load, this text is displayed instead.
+* Accessible Form Controls: Using the <label for="id"> attribute strictly ties a label to its specific <input>. Grouping related radio buttons using <fieldset> and <legend> ensures screen readers announce the context of the choices.
+* ARIA Attributes (Accessible Rich Internet Applications):
+   * aria-label: Provides a recognizable name for elements (e.g., naming the <nav> section).
+   * aria-describedby: Links an input field to a separate paragraph of instructions, so the screen reader reads the instructions when the user focuses on the field.
+   * aria-live: Tells the screen reader to announce dynamic content changes (like success messages) immediately without the user needing to find them.
+*

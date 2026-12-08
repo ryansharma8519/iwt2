@@ -1,0 +1,26 @@
+﻿Experiment No: 12
+
+
+Aim: To design and style a student profile webpage demonstrating CSS element, class, ID, attribute, and combined selectors alongside the principles of CSS specificity and inheritance.
+
+
+Theory: 1. CSS Selectors & Combinators
+* Element Selector: Targets all instances of a specific HTML tag (e.g., body, p, h1).
+* Class Selector (.class): Targets all elements assigned a matching class attribute, allowing reusable styling across multiple components.
+* ID Selector (#id): Targets a single, unique element on the page with a matching id attribute.
+* Attribute Selector ([attr="val"]): Targets elements based on the presence or value of an HTML attribute (e.g., a[href^="mailto:"] or input[data-status="verified"]).
+* Combined Selectors (Combinators): Define relationships between selectors:
+   * Descendant (div p): Selects all matching elements nested inside a parent at any depth.
+   * Child (ul > li): Selects only direct children of a parent element.
+   * Adjacent Sibling (h2 + p): Selects an element immediately following another specified element at the same hierarchy level.
+2. CSS Specificity
+Specificity is the algorithm browsers use to determine which CSS rule applies when multiple rules target the same element. Specificity is calculated as a four-part weight hierarchy (from highest to lowest):
+1. Inline Styles: style="..." (    )
+2. ID Selectors: #student-card (    )
+3. Class, Attribute, and Pseudo-class Selectors: .badge, [data-role], :hover (    )
+4. Element and Pseudo-element Selectors: p, h2, ::before (    )
+When two selectors have equal specificity, the rule declared last in the stylesheet wins.
+3. CSS Inheritance
+Inheritance dictates how property values pass down from parent elements to their descendants:
+   * Inherited Properties: Typography and text-related properties (such as color, font-family, font-size, and line-height) automatically cascade down to child elements unless explicitly overridden.
+   * Non-Inherited Properties: Box-model and layout properties (such as border, padding, margin, and background-color) do not automatically pass to child elements, though they can be forced using the inherit keyword.

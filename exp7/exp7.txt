@@ -1,0 +1,17 @@
+﻿Experiment No: 7
+
+
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+
+Theory:
+
+
+HTML5 Form Validation Overview: HTML5 introduced built-in form validation, which allows the browser to check user input before the form is submitted to a server. This improves user experience and security without requiring complex JavaScript code.
+Key Validation Attributes Used:
+* required: Specifies that an input field cannot be left blank before submitting the form.
+* type="email": Automatically validates that the entered text matches the standard format of an email address (e.g., must contain an "@" symbol).
+* pattern: Uses Regular Expressions (RegEx) to restrict what a user can type. For example, ensuring a phone number only contains numbers or a name only contains letters.
+* min and max: Specifies the minimum and maximum acceptable numerical values for <input type="number"> or dates.
+* minlength and maxlength: Specifies the minimum and maximum number of characters a user can type into a text or password field.
+* title: Used in conjunction with the pattern attribute to display a helpful popup message explaining the required format when the user makes a mistake.

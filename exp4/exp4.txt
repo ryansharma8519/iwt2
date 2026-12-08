@@ -1,0 +1,13 @@
+﻿* Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+* Theory: To create a webpage displaying course information utilizing ordered lists, unordered lists, nested lists, tables, hyperlinks, and internal navigation links in HTML.
+* HTML Tags Used:
+* Navigation Links (<a> with #id): Internal navigation is achieved by assigning an id to an element and linking to it using <a href="#id_name">. This allows the user to jump to different sections of the same page.
+* Hyperlinks (<a> with URL): Used to connect the webpage to external websites (e.g., <a href="[https://example.com](https://example.com)">).
+* Unordered List (<ul>): Used to display a list of items with bullet points where the sequence does not matter. Individual items are defined using the <li> tag.
+* Ordered List (<ol>): Used to display a list of numbered items where the sequence is important. Individual items are defined using the <li> tag.
+* Nested Lists: Creating a list (either ordered or unordered) inside the <li> element of another list. This is useful for sub-topics.
+* Tables (<table>): Used to arrange data into rows and columns.
+* <tr>: Defines a table row.
+* <th>: Defines a table header (bold and centered).
+* <td>: Defines table data (standard cells)
+* *

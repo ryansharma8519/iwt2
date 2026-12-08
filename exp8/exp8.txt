@@ -1,0 +1,27 @@
+﻿Experiment No: 8
+
+
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+
+Theory:
+
+
+HTML5 Semantic Elements & SEO Overview: Modern web development relies on semantic HTML, meaning tags accurately describe the content they contain. This improves both accessibility (for screen readers) and Search Engine Optimization (SEO), helping search engines like Google understand the page structure.
+Key Concepts Used:
+* Meta Tags (<meta>): Placed in the <head>, these provide unseen data about the webpage to search engines.
+   * description: Provides a summary of the page for search engine results.
+   * keywords: Lists relevant search terms.
+   * viewport: Ensures the page is mobile-friendly (crucial for SEO).
+* Favicon (<link rel="icon">): A small icon displayed in the browser tab next to the page title, enhancing brand identity and user experience.
+* Page Title (<title>): The clickable headline that appears on Google search results and the browser tab.
+* Semantic Elements:
+   * <header>: Represents introductory content or navigational links.
+   * <nav>: Defines a block of navigation links.
+   * <main>: Contains the primary, unique content of the page.
+   * <section>: Groups related content together.
+   * <article>: Contains self-contained content that makes sense on its own.
+   * <aside>: Content indirectly related to the main content (like a sidebar for instructor info).
+   * <footer>: Contains copyright data or footer links.
+* Headings (<h1> to <h6>): Defines the hierarchical structure of the content. There should only be one <h1> per page for best SEO practices.
+*

@@ -1,0 +1,13 @@
+﻿Experiment No: 13
+
+
+Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property
+
+
+Theory: Every HTML element is treated as a rectangular box. Designing a clean product or service card relies on controlling how these boxes size themselves and space apart.
+* Content (width and height): Sets the dimensions of the inner area where text and images sit.
+* Padding: Creates transparent space inside the border, pushing content away from the card's edges so text does not touch the frame.
+* Border: Surrounds the padding and content, giving the card a visible outline and rounded corners (border-radius).
+* Margin: Creates transparent space outside the border, separating the card from neighboring cards or the edge of the screen.
+* Backgrounds: Applies colors (background-color) or gradients behind the content and padding layers to make the card stand out from the page.
+* box-sizing: border-box: By default (content-box), adding padding or a border increases an element's total width beyond its set width. Setting box-sizing: border-box forces the browser to include padding and borders inside the specified width and height, preventing layout overflow.

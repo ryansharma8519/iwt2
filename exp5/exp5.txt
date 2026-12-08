@@ -1,0 +1,13 @@
+﻿* Experiment No: 5
+* 
+Aim: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+* Theory: HTML5 Multimedia Elements
+* HTML5 introduced standard elements to embed multimedia directly into webpages without needing third-party plugins (like Flash).
+* <header> & <h1> to <h3>: Used for semantic structuring and creating the main headings for the event.
+* <img> tag: Used to embed images in a web page. It is a self-closing tag.
+* Attributes used: src (specifies the path to the image), alt (alternate text if the image fails to load), width, and height.
+* <audio> tag: Used to embed sound content, such as music or an audio stream.
+* Attributes used: controls (displays play/pause/volume buttons). We use the <source> tag inside it to specify the audio file (src) and its type (type="audio/mp3").
+* <video> tag: Used to embed video content, such as a movie clip or event promo.
+* Attributes used: controls (adds video controls), width, and height. It also uses the <source> tag to specify the video file and type (type="video/mp4").
+* * *

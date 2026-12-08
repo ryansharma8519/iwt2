@@ -1,0 +1,15 @@
+﻿* Experiment No: 6
+* Aim: A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+* Theory
+* HTML Forms Overview: HTML forms are used to collect user input. The user input is most often sent to a server for processing. In a college registration portal, forms are essential for securely gathering student details.
+* Key Form Elements Used:
+* <form>: The container for all input fields.
+* Text Fields (<input type="text">): Used to collect short text like names.
+* Password Fields (<input type="password">): Masks the characters the user types for security.
+* Radio Buttons (<input type="radio">): Allows the user to select exactly one option from a predefined set (e.g., Gender).
+* Checkboxes (<input type="checkbox">): Allows the user to select zero or more options from a set (e.g., Extracurricular Activities).
+* Dropdown Lists (<select> and <option>): Creates a drop-down menu to save space when there are many choices (e.g., Course selection).
+* Text Areas (<textarea>): A multi-line input field for longer text, like a permanent address.
+* Buttons (<button type="submit"> / <button type="reset">): Used to send the form data to the server or clear the form fields.
+* Images (<img>): Used to embed pictures into the web page.
+* * * *

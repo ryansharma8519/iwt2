@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 12 - Student Profile (CSS Selectors &amp; Specificity)</title>
+<style>
+  /* Inheritance from body */
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #1f2937;
+    background-color: #f3f4f6;
+    margin: 24px;
+    line-height: 1.6;
+  }
+
+  /* Element Selector (Specificity: 0,0,1) */
+  h2 {
+    color: #374151;
+    border-bottom: 2px solid #d1d5db;
+    padding-bottom: 4px;
+  }
+
+  /* Class Selector (Specificity: 0,1,0) - overrides element selector */
+  .section-heading {
+    color: #0f766e;
+    border-bottom-color: #0f766e;
+  }
+
+  /* ID Selector (Specificity: 1,0,0) - overrides class and element selectors */
+  #profile-card {
+    max-width: 850px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 2px solid #0f766e;
+    border-radius: 10px;
+    padding: 24px;
+  }
+
+  #student-name {
+    color: #ffffff;
+    margin: 0;
+    font-size: 26px;
+  }
+
+  /* Descendant & Child Combined Selectors */
+  #profile-card header {
+    background-color: #0f766e;
+    color: #ffffff;
+    padding: 18px;
+    border-radius: 6px;
+    text-align: center;
+  }
+
+  .skills-list > li {
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    padding: 6px 12px;
+    margin: 6px 0;
+    border-radius: 4px;
+  }
+
+  /* Adjacent Sibling Selector */
+  h2 + p {
+    font-weight: 500;
+    color: #111827;
+  }
+
+  /* Attribute Selectors */
+  a[target="_blank"] {
+    color: #b45309;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  a[href^="mailto:"] {
+    color: #0369a1;
+    text-decoration: underline;
+  }
+  span[data-level="advanced"] {
+    background-color: #0f766e;
+    color: #ffffff;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    float: right;
+  }
+  span[data-level="intermediate"] {
+    background-color: #d97706;
+    color: #ffffff;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    float: right;
+  }
+</style>
+</head>
+<body>
+
+<div id="profile-card">
+  <header>
+    <h1 id="student-name">Ryan</h1>
+    <p style="margin: 4px 0 0;">B.E. Computer Science &amp; Engineering | Roll No: 2610990232</p>
+  </header>
+
+  <section>
+    <h2 class="section-heading">Academic Overview</h2>
+    <p>First-year B.E. CSE student at Chitkara University, Punjab, exploring modern web technologies, semantic HTML5, and CSS3 architecture.</p>
+  </section>
+
+  <section>
+    <h2 class="section-heading">Technical Competencies (Attribute &amp; Child Selectors)</h2>
+    <ul class="skills-list" style="list-style: none; padding-left: 0;">
+      <li>HTML5 &amp; Semantic Markup <span data-level="advanced">Advanced</span></li>
+      <li>CSS3 Selectors, Specificity &amp; Inheritance <span data-level="advanced">Advanced</span></li>
+      <li>C Programming &amp; Problem Solving <span data-level="intermediate">Intermediate</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="section-heading">Connect &amp; Portfolio</h2>
+    <p>
+      Email: <a href="mailto:ryan.cse@chitkara.edu.in">ryan.cse@chitkara.edu.in</a> |
+      Reference Docs: <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">MDN CSS Guide</a>
+    </p>
+  </section>
+</div>
+
+</body>
+</html>

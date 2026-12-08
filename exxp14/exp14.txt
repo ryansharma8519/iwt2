@@ -1,0 +1,14 @@
+﻿Experiment No: 14
+
+
+Aim: Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+
+Theory: CSS Flexbox (Flexible Box Layout) is a one-dimensional layout model designed to arrange, align, and distribute space among items inside a container, even when their sizes are unknown or dynamic.
+* Flex Container (display: flex): Turning on Flexbox on a parent element makes all its direct children flex items, arranging them along a main axis and a cross axis.
+* Direction (flex-direction): Controls the main axis direction—row (horizontal, left-to-right, default) or column (vertical, top-to-bottom). A menu grid uses row for the outer container and column inside each card so buttons stay pinned to the bottom.
+* Wrapping (flex-wrap: wrap): By default, flex items try to squeeze onto a single line (nowrap). Setting wrap allows cards to drop cleanly onto new rows when the screen narrows, making the layout responsive without complex media queries.
+* Alignment (justify-content and align-items): justify-content: center distributes cards horizontally along the main axis, while align-items: stretch ensures cards on the same row share equal height.
+* Spacing (gap): Sets clean, uniform row and column gutters between flex items without needing uneven outer margins.
+* Sizing (flex: grow shrink basis): Controls how cards resize. For example, flex: 1 1 260px lets each card grow to fill available space (1), shrink if needed (1), and start at a base width of 260px.
+*
